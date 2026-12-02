@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banca Fassina | Frutas Selecionadas em Valinhos</title>
+    <meta name="description" content="Banca Fassina: frutas frescas e selecionadas em Valinhos - SP. Varejo, atacado, reservas de feriados e pedidos com retirada na banca ou entrega.">
+    <meta name="keywords" content="frutas, banca de frutas, Valinhos, atacado, figos, morangos, cestas de frutas, entrega de frutas">
+    <meta name="author" content="Banca Fassina">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#382043">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Banca Fassina | Frutas Selecionadas em Valinhos">
+    <meta property="og:description" content="Frutas frescas todos os dias. Retire na banca ou receba em casa.">
+    <meta property="og:locale" content="pt_BR">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+    <!-- BANNER DE COOKIES -->
+    <aside id="banner-cookies" class="banner-cookies" aria-label="Aviso de cookies">
+        <p>
+            Utilizamos cookies para personalizar sua experiência. Ao continuar navegando, você concorda com a nossa política.
+        </p>
+        <button id="btn-aceitar-cookies" class="btn-cookies" type="button">Entendi e Aceito</button>
+    </aside>
+
+    <!-- NAVBAR HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo" aria-label="Banca Fassina - ir para o início">
+                <span class="logo-badge"><i class="fa-solid fa-lemon" aria-hidden="true"></i></span>
+                <span class="logo-text">Banca <strong>Fassina</strong></span>
+            </a>
+
+            <!-- Menu hambúrguer (100% CSS) para telas pequenas -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir ou fechar o menu">
+            <label for="menu-toggle" class="menu-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+
+            <nav class="nav-menu" aria-label="Navegação principal">
+                <ul class="menu">
+                    <li><a href="#inicio">Início</a></li>
+                    <li class="has-submenu">
+                        <a href="#galeria" aria-haspopup="true">Frutas <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#destaques">Ofertas da Semana</a></li>
+                            <li><a href="#galeria">Frutas do Dia</a></li>
+                            <li><a href="produtos.html">Tabela de Preços</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#sobre" aria-haspopup="true">A Banca <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#sobre">Sobre Nós</a></li>
+                            <li><a href="#servicos">Atacado &amp; Varejo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#contato">Pedidos &amp; Contato</a></li>
+                </ul>
+            </nav>
+
+            <a href="https://wa.me/5519999999999?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20reserva%20de%20frutas." target="_blank" rel="noopener noreferrer" class="btn btn-cta btn-header">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Reservar no Whats
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- HERO SECTION -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="tag-location"><i class="fa-solid fa-location-dot"></i> Valinhos - SP</span>
+                    <h1>Frutas Selecionadas e Sempre Frescas no Coração de Valinhos</h1>
+                    <p>Atendimento no varejo para a sua família e fornecimento em quantidade para mercados, padarias e eventos. <strong>Qualidade</strong>, <em>sabor</em> e <mark>frescor todos os dias</mark>.</p>
+
+                    <div class="hero-buttons">
+                        <a href="#contato" class="btn btn-cta btn-lg">
+                            <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Reservar Frutas
+                        </a>
+                        <a href="#servicos" class="btn btn-outline btn-lg">
+                            Linha de Atacado
+                        </a>
+                    </div>
+
+                    <ul class="hero-trust">
+                        <li class="trust-item"><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Seleção Diária</li>
+                        <li class="trust-item"><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Retirada ou Entrega</li>
+                        <li class="trust-item"><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Kits de Feriados</li>
+                    </ul>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <figure class="hero-image-card">
+                        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80"
+                             srcset="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=480&q=75 480w,
+                                     https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80 800w"
+                             sizes="(max-width: 992px) 100vw, 560px"
+                             width="800" height="533" fetchpriority="high" decoding="async"
+                             alt="Frutas frescas expostas na Banca Fassina">
+                        <figcaption class="floating-badge">
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <div>
+                                <strong>Frutas do Dia</strong>
+                                <span>Chegando Pela Manhã</span>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CARROSSEL DE DESTAQUES -->
+        <section id="destaques" class="carousel-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Em Destaque</span>
+                    <h2>Ofertas e Seleções da Semana</h2>
+                    <p class="section-desc">Passe o mouse sobre o carrossel para pausar a exibição.</p>
+                </div>
+
+                <!-- COMPONENTE CARROSSEL -->
+                <div class="slider-wrapper">
+                    <div class="slider-track">
+                        <img class="slide-img" src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=75" width="800" height="533" loading="lazy" decoding="async" alt="Banca de frutas selecionadas">
+                        <img class="slide-img" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=75" width="800" height="533" loading="lazy" decoding="async" alt="Variedade de frutas frescas">
+                        <img class="slide-img" src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=75" width="800" height="533" loading="lazy" decoding="async" alt="Cestas de frutas especiais">
+                        <img class="slide-img" src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=800&q=75" width="800" height="533" loading="lazy" decoding="async" alt="Mangas Palmer especiais">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE NÓS -->
+        <section id="sobre" class="about-section">
+            <div class="container about-container">
+                <figure class="about-image">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=75" width="800" height="533" loading="lazy" decoding="async" alt="Ambiente da Banca Fassina com frutas variadas">
+                    <figcaption>Nossa banca, com seleção feita à mão todas as manhãs.</figcaption>
+                </figure>
+                <div class="about-content">
+                    <span class="sub-title">Nossa História</span>
+                    <h2>Tradição em Levar o Melhor Frescor para a Sua Mesa</h2>
+                    <p>Localizada na <strong>Av. Invernada</strong>, em frente à <abbr title="Faculdade Anhanguera de Valinhos">Faculdade Anhanguera</abbr>, a Banca Fassina é <em>referência local</em> na seleção de frutas de alta qualidade. Atendemos desde o consumidor que busca praticidade para o dia a dia até grandes demandas comerciais.</p>
+                    <p>Hoje o pedido é simples: escolha as frutas e <mark>retire na banca ou peça a entrega</mark>. Veja os valores na <a href="produtos.html">tabela de preços</a>.</p>
+                    <blockquote class="quote">
+                        “Fruta boa é a que chega fresca na mesa de quem a escolheu.”
+                        <footer>— <cite>Lema da Banca Fassina</cite></footer>
+                    </blockquote>
+                    <p class="nota"><small>Atendimento sujeito à disponibilidade da safra. Entregas em Valinhos e região<sup>*</sup>. Horário de pedidos: <time datetime="07:00">07h</time> às <time datetime="19:00">19h</time>.<br><sup>*</sup>Consulte a taxa de entrega pelo WhatsApp.</small></p>
+
+                    <div class="badges-grid">
+                        <article class="badge-card">
+                            <i class="fa-solid fa-store" aria-hidden="true"></i>
+                            <h3>Loja Física Completa</h3>
+                            <p>Fácil acesso e estacionamento no local.</p>
+                        </article>
+                        <article class="badge-card">
+                            <i class="fa-solid fa-truck-field" aria-hidden="true"></i>
+                            <h3>Atacado Local</h3>
+                            <p>Abastecimento contínuo para mercados e padarias.</p>
+                        </article>
+                        <article class="badge-card">
+                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                            <h3>Reservas de Festas</h3>
+                            <p>Garantia de cestas e frutas para Natal e feriados.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODALIDADES DE COMPRA / SERVIÇOS -->
+        <section id="servicos" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Como Atendemos</span>
+                    <h2>Soluções para Consumo Próprio e Negócios</h2>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-apple-whole"></i></div>
+                        <h3>Varejo Diário</h3>
+                        <p>Frutas frescas selecionadas manualmente para o consumo da sua família com atendimento ágil.</p>
+                        <a href="#contato" class="card-link">Saber mais <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card highlight-card">
+                        <div class="service-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                        <h3>Atacado Comercial</h3>
+                        <p>Fornecimento em quantidade com preços especiais para mercados, padarias, restaurantes e lanchonetes.</p>
+                        <a href="#contato" class="card-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-gifts"></i></div>
+                        <h3>Reservas de Feriados</h3>
+                        <p>Garanta frutas especiais para Natal, Ano Novo e datas comemorativas sem filas e com antecedência.</p>
+                        <a href="#contato" class="card-link">Fazer Reserva <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                        <h3>Retire ou Receba em Casa</h3>
+                        <p>Faça seu pedido pelo formulário e escolha: passe na banca para retirar a sacola pronta ou receba no seu endereço.</p>
+                        <a href="#pedido" class="card-link">Fazer Pedido <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="services-extra">
+                    <div class="extra-box">
+                        <h3>Como fazer seu pedido</h3>
+                        <ol class="steps-list">
+                            <li>Preencha o formulário de <a href="#pedido">pedido</a>.</li>
+                            <li>Escolha <strong>retirar na banca</strong> ou <strong>receber em casa</strong>.</li>
+                            <li>Informe a data e o horário desejados.</li>
+                            <li>Confirme pelo WhatsApp e pronto!</li>
+                        </ol>
+                    </div>
+
+                    <div class="extra-box">
+                        <h3>Formas de atendimento</h3>
+                        <dl class="info-dl">
+                            <dt>Retirada</dt>
+                            <dd>Sem taxa. Pedido pronto na banca no horário combinado.</dd>
+                            <dt>Entrega</dt>
+                            <dd>Para Valinhos e região, com taxa informada na confirmação.</dd>
+                            <dt>Atacado</dt>
+                            <dd>Condições especiais sob orçamento.</dd>
+                        </dl>
+                    </div>
+
+                    <div class="extra-box">
+                        <h3>Links úteis</h3>
+                        <ul class="links-list">
+                            <li><a href="produtos.html">Tabela de preços (página)</a></li>
+                            <li><a href="downloads/tabela-de-precos-banca-fassina.pdf" download>Baixar tabela de preços (PDF)</a></li>
+                            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Invernada+320+Valinhos+SP" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA DE FRUTAS COM FLIP CARDS 3D E LIGHTBOX 100% CSS -->
+        <section id="galeria" class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Vitrine Digital</span>
+                    <h2>Frutas em Destaque</h2>
+                    <p class="section-desc">Passe o mouse no card para ver detalhes ou clique em <strong>Ampliar Foto</strong> para ver em alta resolução.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- CARD FLIP 1 -->
+                    <div class="card-container">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=600&q=80" width="600" height="400" loading="lazy" decoding="async" alt="Morangos Frescos">
+                                <span class="gallery-tag tag-green">Chegou Hoje</span>
+                                <div class="card-front-title">Morangos Selecionados</div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Morangos Premium</h3>
+                                <p>Morangos suculentos e doces, colhidos no ponto certo. Ideais para sobremesas e consumo natural.</p>
+                                <div class="card-actions">
+                                    <a href="#img1" class="btn btn-outline-light"><i class="fa-solid fa-expand"></i> Ampliar Foto</a>
+                                    <a href="https://wa.me/5519999999999?text=Quero%20morangos" class="btn btn-cta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Pedir no Whats</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD FLIP 2 -->
+                    <div class="card-container">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=600&q=80" width="600" height="400" loading="lazy" decoding="async" alt="Uvas de Mesa">
+                                <span class="gallery-tag tag-red">Ideal para Festas</span>
+                                <div class="card-front-title">Uvas Doces</div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Uvas Sem Semente</h3>
+                                <p>Cachos selecionados, crocantes e extremamente doces. Perfeitos para montar tábuas de frutas.</p>
+                                <div class="card-actions">
+                                    <a href="#img2" class="btn btn-outline-light"><i class="fa-solid fa-expand"></i> Ampliar Foto</a>
+                                    <a href="https://wa.me/5519999999999?text=Quero%20uvas" class="btn btn-cta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Pedir no Whats</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD FLIP 3 -->
+                    <div class="card-container">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=600&q=80" width="600" height="400" loading="lazy" decoding="async" alt="Mangas Palmer">
+                                <span class="gallery-tag tag-orange">Opção em Caixas</span>
+                                <div class="card-front-title">Mangas Palmer Extra</div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Mangas Palmer</h3>
+                                <p>Mangas sem fiapo, muito macias e bastante doces. Disponíveis por quilo ou caixa fechada.</p>
+                                <div class="card-actions">
+                                    <a href="#img3" class="btn btn-outline-light"><i class="fa-solid fa-expand"></i> Ampliar Foto</a>
+                                    <a href="https://wa.me/5519999999999?text=Quero%20mangas" class="btn btn-cta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Pedir no Whats</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD FLIP 4 -->
+                    <div class="card-container">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <img src="https://images.unsplash.com/photo-1601379760607-78be3d4ff432?auto=format&fit=crop&w=600&q=80" width="600" height="400" loading="lazy" decoding="async" alt="Figos Especiais">
+                                <span class="gallery-tag tag-purple">Especialidade</span>
+                                <div class="card-front-title">Figos Roxos Premium</div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Figos de Valinhos</h3>
+                                <p>A verdadeira especialidade da nossa região! Figos graúdos, frescos e colhidos diariamente.</p>
+                                <div class="card-actions">
+                                    <a href="#img4" class="btn btn-outline-light"><i class="fa-solid fa-expand"></i> Ampliar Foto</a>
+                                    <a href="https://wa.me/5519999999999?text=Quero%20figos" class="btn btn-cta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Pedir no Whats</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD FLIP 5 (IMAGEM DA MELANCIA CORRIGIDA E ATUALIZADA) -->
+                    <div class="card-container">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <img src="https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?auto=format&fit=crop&w=600&q=80" width="600" height="400" loading="lazy" decoding="async" alt="Melancias Doces">
+                                <span class="gallery-tag tag-green">Direto do Produtor</span>
+                                <div class="card-front-title">Melancias Inteiras</div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Melancias Selecionadas</h3>
+                                <p>Frutas bem vermelhas e muito suculentas. Entregamos inteiras ou cortadas em pedaços sob encomenda.</p>
+                                <div class="card-actions">
+                                    <a href="#img5" class="btn btn-outline-light"><i class="fa-solid fa-expand"></i> Ampliar Foto</a>
+                                    <a href="https://wa.me/5519999999999?text=Quero%20melancia" class="btn btn-cta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Pedir no Whats</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD FLIP 6 -->
+                    <div class="card-container">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80" width="600" height="400" loading="lazy" decoding="async" alt="Cestas Especiais">
+                                <span class="gallery-tag tag-red">Sob Encomenda</span>
+                                <div class="card-front-title">Cestas Personalizadas</div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Cestas de Presente</h3>
+                                <p>Montamos cestas com seleção exclusiva de frutas para presentes corporativos ou festas de fim de ano.</p>
+                                <div class="card-actions">
+                                    <a href="#img6" class="btn btn-outline-light"><i class="fa-solid fa-expand"></i> Ampliar Foto</a>
+                                    <a href="https://wa.me/5519999999999?text=Quero%20uma%20cesta" class="btn btn-cta" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Pedir no Whats</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ESTRUTURA DOS MODAIS LIGHTBOX (100% CSS VIA :target) -->
+        <div class="lightbox" id="img1">
+            <a href="#galeria" class="lightbox-overlay"></a>
+            <div class="lightbox-content">
+                <a href="#galeria" class="close-btn">&times;</a>
+                <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1200&q=80" width="1200" height="800" loading="lazy" decoding="async" alt="Morangos Selecionados Ampliada">
+                <div class="lightbox-caption">Morangos Selecionados - Caixas e Bandejas Frescas</div>
+            </div>
+        </div>
+
+        <div class="lightbox" id="img2">
+            <a href="#galeria" class="lightbox-overlay"></a>
+            <div class="lightbox-content">
+                <a href="#galeria" class="close-btn">&times;</a>
+                <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=1200&q=80" width="1200" height="800" loading="lazy" decoding="async" alt="Uvas Doces Ampliada">
+                <div class="lightbox-caption">Uvas de Mesa Sem Semente - Doces e Crocantes</div>
+            </div>
+        </div>
+
+        <div class="lightbox" id="img3">
+            <a href="#galeria" class="lightbox-overlay"></a>
+            <div class="lightbox-content">
+                <a href="#galeria" class="close-btn">&times;</a>
+                <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=1200&q=80" width="1200" height="800" loading="lazy" decoding="async" alt="Mangas Palmer Extra Ampliada">
+                <div class="lightbox-caption">Mangas Palmer Extra - Suculentas e Sem Fiapo</div>
+            </div>
+        </div>
+
+        <div class="lightbox" id="img4">
+            <a href="#galeria" class="lightbox-overlay"></a>
+            <div class="lightbox-content">
+                <a href="#galeria" class="close-btn">&times;</a>
+                <img src="https://images.unsplash.com/photo-1601379760607-78be3d4ff432?auto=format&fit=crop&w=1200&q=80" width="1200" height="800" loading="lazy" decoding="async" alt="Figos Roxos Premium Ampliada">
+                <div class="lightbox-caption">Figos Roxos Premium - Tradicional Colheita de Valinhos</div>
+            </div>
+        </div>
+
+        <!-- LIGHTBOX 5 (IMAGEM DA MELANCIA CORRIGIDA E ATUALIZADA) -->
+        <div class="lightbox" id="img5">
+            <a href="#galeria" class="lightbox-overlay"></a>
+            <div class="lightbox-content">
+                <a href="#galeria" class="close-btn">&times;</a>
+                <img src="https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?auto=format&fit=crop&w=1200&q=80" width="1200" height="800" loading="lazy" decoding="async" alt="Melancias Inteiras Ampliada">
+                <div class="lightbox-caption">Melancias Doces - Venda por Quilo ou Unidade Fechada</div>
+            </div>
+        </div>
+
+        <div class="lightbox" id="img6">
+            <a href="#galeria" class="lightbox-overlay"></a>
+            <div class="lightbox-content">
+                <a href="#galeria" class="close-btn">&times;</a>
+                <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=1200&q=80" width="1200" height="800" loading="lazy" decoding="async" alt="Cestas Personalizadas Ampliada">
+                <div class="lightbox-caption">Cestas Especiais de Frutas - Montagem Personalizada para Presentes</div>
+            </div>
+        </div>
+
+        <!-- CONTATO E RESERVAS -->
+        <section id="contato" class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <span class="sub-title">Fale Conosco</span>
+                    <h2>Venha nos Visitar ou Faça a Sua Reserva</h2>
+                    <p>Estamos localizados em um ponto de fácil acesso em Valinhos para você fazer suas compras diárias, retirar seus pedidos ou recebê-los em casa.</p>
+
+                    <address class="info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                            <div>
+                                <strong>Endereço:</strong>
+                                <p>Av. Invernada, 320 - Parque Nova Suíça, Valinhos - SP<br><em>(Em frente à Faculdade Anhanguera)</em></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                            <div>
+                                <strong>Horário de Funcionamento:</strong>
+                                <p>Segunda a Sábado: 07:00 às 19:00<br>Domingos e Feriados: 07:00 às 13:00</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            <div>
+                                <strong>WhatsApp para Pedidos:</strong>
+                                <p><a href="tel:+5519999999999">(19) 99999-9999</a></p>
+                            </div>
+                        </div>
+                    </address>
+                </div>
+
+                <div class="contact-form-card" id="pedido">
+                    <h3>Faça seu Pedido ou Reserva</h3>
+                    <p>Preencha os dados abaixo, escolha se prefere <strong>retirar na banca</strong> ou <strong>receber em casa</strong> e envie o pedido pelo WhatsApp.</p>
+
+                    <form class="contact-form" id="form-pedido" action="#pedido" method="post" autocomplete="on">
+
+                        <fieldset class="form-fieldset">
+                            <legend>1. Seus dados</legend>
+
+                            <div class="form-group">
+                                <label for="nome">Seu Nome</label>
+                                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo"
+                                       required minlength="3" maxlength="60"
+                                       pattern="[A-Za-zÀ-ÿ' ]{3,60}"
+                                       title="Use apenas letras e espaços (mínimo 3 caracteres)." autocomplete="name">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="whatsapp">Seu WhatsApp</label>
+                                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(19) 99999-9999"
+                                           required maxlength="15" inputmode="numeric"
+                                           pattern="\(\d{2}\) ?9\d{4}-\d{4}"
+                                           title="Formato: (19) 99999-9999" autocomplete="tel">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">E-mail <small>(opcional)</small></label>
+                                    <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="form-fieldset">
+                            <legend>2. Seu pedido</legend>
+
+                            <div class="form-group">
+                                <label for="tipo">Tipo de Pedido</label>
+                                <select id="tipo" name="tipo" required>
+                                    <option value="" disabled selected>Selecione...</option>
+                                    <optgroup label="Consumo">
+                                        <option value="varejo">Compra Pessoal (Varejo)</option>
+                                        <option value="reserva">Reserva para Feriados / Festas</option>
+                                    </optgroup>
+                                    <optgroup label="Comercial">
+                                        <option value="atacado">Atacado para Comércio / Empresa</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <span class="label-like" id="lbl-frutas">Frutas de interesse</span>
+                                <div class="check-grid" role="group" aria-labelledby="lbl-frutas">
+                                    <label class="check-item"><input type="checkbox" name="frutas" value="Morangos"> Morangos</label>
+                                    <label class="check-item"><input type="checkbox" name="frutas" value="Uvas"> Uvas</label>
+                                    <label class="check-item"><input type="checkbox" name="frutas" value="Mangas"> Mangas</label>
+                                    <label class="check-item"><input type="checkbox" name="frutas" value="Figos"> Figos</label>
+                                    <label class="check-item"><input type="checkbox" name="frutas" value="Melancia"> Melancia</label>
+                                    <label class="check-item"><input type="checkbox" name="frutas" value="Cesta de presente"> Cesta de presente</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensagem">Quantidades ou Mensagem</label>
+                                <textarea id="mensagem" name="mensagem" rows="3" maxlength="300"
+                                          placeholder="Ex: 2 bandejas de morango e 1 melancia."></textarea>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="form-fieldset">
+                            <legend>3. Como você quer receber?</legend>
+
+                            <div class="entrega-opcoes" role="radiogroup" aria-label="Forma de recebimento">
+                                <label class="opcao-card">
+                                    <input type="radio" name="recebimento" id="rec-retirada" value="retirada" required>
+                                    <span class="opcao-corpo">
+                                        <i class="fa-solid fa-store" aria-hidden="true"></i>
+                                        <strong>Retirar na banca</strong>
+                                        <small>Sem taxa</small>
+                                    </span>
+                                </label>
+
+                                <label class="opcao-card">
+                                    <input type="radio" name="recebimento" id="rec-entrega" value="entrega">
+                                    <span class="opcao-corpo">
+                                        <i class="fa-solid fa-motorcycle" aria-hidden="true"></i>
+                                        <strong>Receber em casa</strong>
+                                        <small>Valinhos e região</small>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <!-- Aparece quando escolhe RETIRADA -->
+                            <div id="bloco-retirada" class="bloco-condicional" hidden>
+                                <p class="bloco-aviso"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                    Retire em: <strong>Av. Invernada, 320 - Parque Nova Suíça, Valinhos - SP</strong> (em frente à Faculdade Anhanguera).</p>
+                            </div>
+
+                            <!-- Aparece quando escolhe ENTREGA -->
+                            <div id="bloco-entrega" class="bloco-condicional" hidden>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="cep">CEP</label>
+                                        <input type="text" id="cep" name="cep" placeholder="13270-000" maxlength="9" inputmode="numeric"
+                                               pattern="\d{5}-\d{3}" title="Formato: 00000-000" autocomplete="postal-code">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cidade">Cidade</label>
+                                        <input type="text" id="cidade" name="cidade" value="Valinhos" maxlength="40" autocomplete="address-level2">
+                                    </div>
+                                </div>
+
+                                <div class="form-row form-row-rua">
+                                    <div class="form-group">
+                                        <label for="rua">Rua / Avenida</label>
+                                        <input type="text" id="rua" name="rua" placeholder="Nome da rua" maxlength="80" autocomplete="address-line1">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="numero">Número</label>
+                                        <input type="text" id="numero" name="numero" placeholder="123" maxlength="8"
+                                               pattern="\d{1,5}[A-Za-z]?|[Ss]/[Nn]" title="Número da casa (ex.: 123, 45A ou S/N)">
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="bairro">Bairro</label>
+                                        <input type="text" id="bairro" name="bairro" maxlength="50">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="complemento">Complemento <small>(opcional)</small></label>
+                                        <input type="text" id="complemento" name="complemento" placeholder="Apto, bloco, referência" maxlength="60">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Data e hora (valem para retirada e entrega) -->
+                            <div id="bloco-data" class="bloco-condicional" hidden>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="data" id="lbl-data">Data</label>
+                                        <input type="date" id="data" name="data">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="hora" id="lbl-hora">Horário</label>
+                                        <input type="time" id="hora" name="hora" min="07:00" max="19:00" step="900">
+                                    </div>
+                                </div>
+                                <p class="hint">Atendemos de 07h às 19h (domingos e feriados até 13h).</p>
+                            </div>
+                        </fieldset>
+
+                        <label class="check-item check-termos">
+                            <input type="checkbox" id="termos" name="termos" required>
+                            Concordo em ser contatado pelo WhatsApp para confirmar meu pedido.
+                        </label>
+
+                        <button type="submit" class="btn btn-cta btn-block">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Enviar Pedido pelo WhatsApp
+                        </button>
+                        <button type="reset" class="btn btn-outline btn-block btn-reset">Limpar formulário</button>
+
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo logo-footer">
+                    <span class="logo-badge"><i class="fa-solid fa-lemon" aria-hidden="true"></i></span>
+                    <span class="logo-text">Banca <strong>Fassina</strong></span>
+                </a>
+                <p>Sua referência em frutas selecionadas, atendimento amigável e fornecimento comercial em Valinhos - SP.</p>
+            </div>
+
+            <nav class="footer-links" aria-label="Navegação do rodapé">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#destaques">Destaques</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Atacado &amp; Varejo</a></li>
+                    <li><a href="#galeria">Frutas do Dia</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="produtos.html">Tabela de Preços</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="social-icons">
+                    <!-- TODO: trocar pelo link real do Instagram da banca -->
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://wa.me/5519999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Invernada+320+Valinhos+SP" target="_blank" rel="noopener noreferrer" aria-label="Localização no Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Banca Fassina. Todos os direitos reservados. Valinhos - SP.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

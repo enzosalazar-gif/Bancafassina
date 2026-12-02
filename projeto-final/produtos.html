@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Preços | Banca Fassina</title>
+    <meta name="description" content="Tabela de preços das frutas da Banca Fassina em Valinhos - SP, com unidades, valores e disponibilidade.">
+    <meta name="author" content="Banca Fassina">
+    <meta name="theme-color" content="#382043">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Quicksand:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" aria-label="Banca Fassina - página inicial">
+                <span class="logo-badge"><i class="fa-solid fa-lemon" aria-hidden="true"></i></span>
+                <span class="logo-text">Banca <strong>Fassina</strong></span>
+            </a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir ou fechar o menu">
+            <label for="menu-toggle" class="menu-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+            <nav class="nav-menu" aria-label="Navegação principal">
+                <ul class="menu">
+                    <li><a href="index.html#inicio">Início</a></li>
+                    <li class="has-submenu">
+                        <a href="index.html#galeria" aria-haspopup="true">Frutas <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                        <ul class="submenu">
+                            <li><a href="index.html#destaques">Ofertas da Semana</a></li>
+                            <li><a href="index.html#galeria">Frutas do Dia</a></li>
+                            <li><a href="produtos.html">Tabela de Preços</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="index.html#sobre" aria-haspopup="true">A Banca <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                        <ul class="submenu">
+                            <li><a href="index.html#sobre">Sobre Nós</a></li>
+                            <li><a href="index.html#servicos">Atacado &amp; Varejo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html#contato">Pedidos &amp; Contato</a></li>
+                </ul>
+            </nav>
+            <a href="index.html#pedido" class="btn btn-cta btn-header"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Fazer Pedido</a>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="page-hero">
+            <div class="container">
+                <ol class="breadcrumb" aria-label="Você está em">
+                    <li><a href="index.html">Início</a></li>
+                    <li aria-current="page">Tabela de Preços</li>
+                </ol>
+                <h1>Tabela de Preços</h1>
+                <p>Frutas selecionadas, com retirada na banca ou entrega.</p>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="container">
+                <h2>Frutas e valores</h2>
+                <p><small>Valores ilustrativos para fins acadêmicos, sujeitos à alteração conforme a safra.</small></p>
+
+                <div class="table-wrap">
+                    <table class="tabela">
+                        <caption>Preços por fruta e unidade de venda</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Fruta</th>
+                                <th scope="col">Unidade</th>
+                                <th scope="col" class="num">Preço (R$)</th>
+                                <th scope="col">Disponibilidade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Morangos selecionados</th><td>Bandeja 300 g</td><td class="num">8,90</td><td>Diária</td></tr>
+                            <tr><th scope="row">Uvas sem semente</th><td>Quilo</td><td class="num">18,90</td><td>Diária</td></tr>
+                            <tr>
+                                <th scope="row" rowspan="2">Mangas Palmer</th>
+                                <td>Quilo</td><td class="num">9,90</td><td>Diária</td>
+                            </tr>
+                            <tr><td>Caixa fechada (6 kg)</td><td class="num">49,90</td><td>Sob encomenda</td></tr>
+                            <tr><th scope="row">Figos roxos de Valinhos</th><td>Bandeja 400 g</td><td class="num">14,90</td><td>Safra</td></tr>
+                            <tr><th scope="row">Melancia</th><td>Quilo</td><td class="num">3,90</td><td>Diária</td></tr>
+                            <tr><th scope="row">Cesta de presente</th><td>Unidade</td><td class="num">89,90</td><td>Sob encomenda</td></tr>
+                        </tbody>
+                        <tfoot>
+                            <tr><td colspan="4">Atacado: consulte condições especiais pelo WhatsApp.</td></tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <a href="downloads/tabela-de-precos-banca-fassina.pdf" class="btn btn-cta btn-download" download>Baixar tabela em PDF</a>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="container">
+                <h2>Retirada ou entrega</h2>
+
+                <div class="table-wrap">
+                    <table class="tabela">
+                        <caption>Comparativo entre as formas de receber o pedido</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" rowspan="2">Forma</th>
+                                <th scope="col" colspan="2">Condições</th>
+                            </tr>
+                            <tr>
+                                <th scope="col">Taxa</th>
+                                <th scope="col">Horário</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Retirar na banca</th><td>Sem taxa</td><td>Seg. a Sáb.: 07h às 19h<br>Dom. e feriados: 07h às 13h</td></tr>
+                            <tr><th scope="row">Receber em casa</th><td>Informada na confirmação</td><td>Mesmo horário, conforme agenda de entregas</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Categorias de produtos</h3>
+                <ul class="links-list">
+                    <li>Frutas vermelhas
+                        <ul>
+                            <li>Morangos</li>
+                        </ul>
+                    </li>
+                    <li>Frutas de mesa
+                        <ul>
+                            <li>Uvas</li>
+                            <li>Figos</li>
+                        </ul>
+                    </li>
+                    <li>Frutas tropicais
+                        <ul>
+                            <li>Mangas</li>
+                            <li>Melancias</li>
+                        </ul>
+                    </li>
+                    <li>Presentes
+                        <ul>
+                            <li>Cestas personalizadas</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <p><a href="index.html#pedido">Fazer um pedido agora</a> &middot;
+                   <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Invernada+320+Valinhos+SP" target="_blank" rel="noopener noreferrer">Ver a banca no mapa</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom" style="border-top:none">
+            <div class="container">
+                <p><a href="index.html" style="color:inherit">Voltar ao início</a> &middot; &copy; 2026 Banca Fassina. Valinhos - SP.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
